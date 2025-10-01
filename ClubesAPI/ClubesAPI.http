@@ -1,0 +1,6 @@
+@ClubesAPI_HostAddress = http://localhost:5202
+
+GET {{ClubesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
